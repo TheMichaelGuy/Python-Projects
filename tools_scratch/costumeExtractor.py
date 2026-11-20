@@ -31,8 +31,7 @@ def input_validation(input : str):
 
 loopfor : int = len(argv) - 1
 if loopfor < 1:
-    print("Enter filenames as additional command line arguments")
-    exit
+    raise Exception("Enter filenames as additional command line arguments")
 
 # importlib execution
 def main(*args):

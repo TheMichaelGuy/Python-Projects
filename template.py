@@ -27,7 +27,7 @@ def main(*args):
     leng: int = len(args)
 
     if leng < 3:
-        for img in glob(str(in_dir + '*.svg')):
+        for img in glob(str(in_dir + '*.*')):
             function(img[len(in_dir):], in_dir, out_dir)
     else:
         i: int = 2
